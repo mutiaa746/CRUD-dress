@@ -13,6 +13,12 @@ class DressController extends Controller
     return view('dresses.index', compact('dresses'));
 }
 
+    public function show($id)
+{
+    $dress = Dress::findOrFail($id);
+    return view('dresses.show', compact('dress'));
+}
+
     public function create()
     {
         return view('dresses.create');

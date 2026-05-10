@@ -18,7 +18,11 @@
 
     @foreach ($dresses as $dress)
     <tr>
-        <td>{{ $dress->name }}</td>
+        <td>
+    <a href="/dresses/{{ $dress->id }}">
+        {{ $dress->name }}
+    </a>
+        </td>
         <td>{{ $dress->size }}</td>
         <td>Rp {{ $dress->price }}</td>
         <td>
