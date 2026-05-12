@@ -1,9 +1,11 @@
-<h1>Detail Dress</h1>
+<h1>Tambah Dress</h1>
 
-<p><strong>Nama:</strong> {{ $dress->name }}</p>
-<p><strong>Ukuran:</strong> {{ $dress->size }}</p>
-<p><strong>Harga:</strong> Rp {{ $dress->price }}</p>
-<p><strong>Deskripsi:</strong></p>
-<p>{{ $dress->description }}</p>
+<form action="/dresses" method="POST">
+    @csrf
 
-<a href="/dresses">Kembali</a>
+    <input type="text" name="name" placeholder="Nama"><br>
+    <input type="text" name="size" placeholder="Ukuran"><br>
+    <input type="number" name="price" placeholder="Harga"><br>
+    <textarea name="description" placeholder="Deskripsi"></textarea><br>
+    <button type="submit">Simpan</button>
+</form>
